@@ -1,0 +1,28 @@
+@'
+# node / builds
+node_modules/
+dist/
+build/
+coverage/
+*.log
+*.tmp
+
+# env & secrets
+.env
+.env.*
+!.env.example
+
+# platform / tools
+.vercel/
+.next/
+.pnpm-store/
+.turbo/
+.DS_Store
+
+# artifacts besar
+*.zip
+*.tar
+*.7z
+'@ | Set-Content -Encoding utf8 .gitignore
+
+type .gitignore
