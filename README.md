@@ -1,139 +1,109 @@
-🌸 Sijati Frontend (sijati_fe)
+# SIJATI Frontend
 
-Frontend web untuk aplikasi Sijati — sistem manajemen florist & order.
-Dibangun menggunakan React + Vite + TypeScript + TailwindCSS, dengan
-integrasi API dari backend sijati_be.
+Frontend application for **SIJATI — Sistem Informasi Jakarta Timur**, a public information chatbot developed for Suku Dinas Komunikasi, Informatika dan Statistik Kota Administrasi Jakarta Timur.
 
-------------------------------------------------------------------------
+SIJATI provides a conversational interface for accessing institutional information while also providing administrative tools for managing FAQ content, documents, chat activity, feedback, users, and login records.
 
-🚀 Tech Stack
+## Deployment Context
 
--   React + Vite → framework & bundler
--   TypeScript → static typing
--   TailwindCSS → styling
--   Framer Motion → animasi
--   Axios → HTTP client
--   React Router → routing
--   ESLint + Prettier → code quality
+SIJATI was released through the official Sudin Kominfotik Jakarta Timur website:
 
-------------------------------------------------------------------------
+https://kominfotikjt.jakarta.go.id/
 
-📂 Struktur Folder
+This repository contains the frontend application used to support the SIJATI workflow.
 
-    sijati_fe/
-    ├── public/                # asset statis
-    ├── src/
-    │   ├── assets/            # gambar/icon
-    │   ├── components/        # komponen UI reusable
-    │   ├── pages/             # halaman utama
-    │   ├── routes/            # konfigurasi route
-    │   ├── services/          # API service (axios)
-    │   ├── utils/             # helper/utility
-    │   ├── App.tsx            # root app
-    │   └── main.tsx           # entrypoint React
-    ├── .env.example           # contoh environment variables
-    ├── index.html
-    ├── package.json
-    └── README.md
+## Key Features
 
-------------------------------------------------------------------------
+### Public Interface
+- Chatbot interface for public information queries
+- FAQ browsing
+- Responsive landing page
+- User authentication and account flows
 
-⚙️ Setup & Instalasi
+### Administrative Interface
+- FAQ management
+- Document upload and document detail views
+- Chat history
+- Chatbot usage statistics
+- Feedback history
+- User management
+- Login log monitoring
 
-1. Clone repository
+## Technology Stack
 
-    git clone https://github.com/Nizaru-gpt/sijati_fe.git
-    cd sijati_fe
+- React
+- JavaScript
+- React Router
+- Axios
+- Firebase
+- Tailwind CSS
+- Framer Motion
+- Recharts
+- SweetAlert2
 
-2. Install dependencies
+## Main Pages
 
-    npm install
+```text
+src/pages/
+├── Chatbot.jsx
+├── FAQUser.jsx
+├── FAQManagement.jsx
+├── UploadDokumen.jsx
+├── DokumenDetail.jsx
+├── ChatHistory.jsx
+├── StatistikChatbot.jsx
+├── FeedbackHistory.jsx
+├── ManagementUser.jsx
+├── LoginLogs.jsx
+├── LoginPage.jsx
+├── RegisterPage.jsx
+└── ResetPasswordPage.jsx
+```
 
-3. Setup environment variables
+## Related Backend
 
-Buat file .env dari template .env.example:
+Backend repository:
 
-    cp .env.example .env
+https://github.com/Nizaru-gpt/sijati_be
 
-Isi dengan konfigurasi sesuai environment:
+The frontend communicates with the SIJATI backend through HTTP APIs.
 
-    VITE_API_URL=http://localhost:3000   # URL backend API
-    VITE_FIREBASE_API_KEY=your_firebase_key
-    VITE_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
-    VITE_FIREBASE_PROJECT_ID=your_project_id
-    VITE_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
-    VITE_FIREBASE_MESSAGING_SENDER_ID=123456789
-    VITE_FIREBASE_APP_ID=1:123456789:web:abcdef
+## Environment Variables
 
-  ⚠️ Jangan commit .env, gunakan .env.example sebagai template.
+Create a local `.env` file based on `.env.example`.
 
-------------------------------------------------------------------------
+```env
+REACT_APP_BASE_URL_BACKEND=http://localhost:2000
+REACT_APP_OPENROUTER_API_KEY=
+```
 
-🖥️ Development
+Do not commit secrets or production credentials.
 
-Jalankan project di mode development:
+## Getting Started
 
-    npm run dev
+```bash
+git clone https://github.com/Nizaru-gpt/sijati_fe.git
+cd sijati_fe
+npm install
+npm start
+```
 
-Akses di: http://localhost:5173
+The development server uses the configuration provided by Create React App.
 
-------------------------------------------------------------------------
+## Build
 
-🏗️ Build
+```bash
+npm run build
+```
 
-Build untuk production:
+The production build is generated in the `build/` directory.
 
-    npm run build
+## Project Context
 
-Preview hasil build:
+This project was developed during a Web Developer internship at Sudin Kominfotik Jakarta Timur as part of the SIJATI public information service.
 
-    npm run preview
+## Author
 
-Folder hasil build: dist/
-
-------------------------------------------------------------------------
-
-📜 Scripts
-
--   npm run dev → start development server
--   npm run build → build untuk production
--   npm run preview → preview hasil build
--   npm run lint → jalankan ESLint
-
-------------------------------------------------------------------------
-
-🚀 Deployment
-
-Vercel
-
-1.  Hubungkan repo ke Vercel
-2.  Atur environment variables sesuai .env
-3.  Deploy otomatis dari branch main
-
-Netlify
-
-1.  Hubungkan repo ke Netlify
-2.  Tambahkan environment variables
-3.  Build command: npm run build
-    Publish directory: dist/
-
-Static Hosting
-
-Hasil build ada di folder dist/, bisa diupload ke server statis (Nginx,
-Apache, dll).
-
-------------------------------------------------------------------------
-
-🤝 Kontribusi
-
-1.  Fork repo ini
-2.  Buat branch baru (git checkout -b feature/fitur-baru)
-3.  Commit perubahan (git commit -m 'Tambah fitur baru')
-4.  Push ke branch (git push origin feature/fitur-baru)
-5.  Buat Pull Request
-
-------------------------------------------------------------------------
-
-📜 License
-
-MIT © 2025 Nizaru-gpt
+Nizar Qulubi  
+GitHub: https://github.com/Nizaru-gpt  
+LinkedIn: https://www.linkedin.com/in/nizar-qulubi
